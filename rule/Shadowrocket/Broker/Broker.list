@@ -2,6 +2,7 @@
 # AUTHOR: DYW9980
 # UPDATED: 2026-06-15
 # TYPE: Futu/Moomoo
+# DESCRIPTION: Futu & Moomoo Trading Rules
 
 DOMAIN-SUFFIX,futuhk.com
 DOMAIN-SUFFIX,futu.link
@@ -18,6 +19,7 @@ DOMAIN-SUFFIX,futu6.com
 DOMAIN-SUFFIX,futu7.com
 DOMAIN-SUFFIX,futu8.com
 DOMAIN-SUFFIX,futu9.com
+
 DOMAIN-SUFFIX,futuinc.com
 DOMAIN-SUFFIX,futuniuniu.com
 DOMAIN-SUFFIX,futu.cn
@@ -36,8 +38,8 @@ DOMAIN-SUFFIX,fututrustee.com
 DOMAIN-SUFFIX,moomoo.com
 DOMAIN-SUFFIX,moomooequity.com
 DOMAIN-SUFFIX,moomootrustee.com
-DOMAIN-SUFFIX,api.moomoobull.com
 
+DOMAIN,api.moomoobull.com
 DOMAIN,cdn.futustatic.com
 DOMAIN,qtcard.futunn.com
 DOMAIN,qtcardfthk.futufin.com
@@ -46,4 +48,5 @@ DOMAIN,api.futunn.com
 DOMAIN,api5.futunn.com
 DOMAIN,trade.futunn.com
 DOMAIN,support.futunn.com
+
 DOMAIN,download.futunn.com
